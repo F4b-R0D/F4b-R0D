@@ -12,19 +12,19 @@ Spatial econometrics and causal inference · Transportation and infrastructure e
 
 ## Current Research Projects
 
-### [Rail Connectivity Disruptions and Demographic Resilience in Remote Canada: Quasi-Experimental Evidence from the Hudson Bay Railway Corridor, 1996–2021](https://github.com/F4b-R0D/hudson-bay-railway-connectivity)
+### [Rail Connectivity Disruptions and Socioeconomic Resilience in Remote Canada: Quasi-Experimental Evidence from the Hudson Bay Railway Corridor, 1996–2021](https://github.com/F4b-R0D/hudson-bay-railway-connectivity)
 
 **MA research paper — Work in progress**
 
 An ex post evaluation of the 2017–2018 Hudson Bay Railway disruption and its effects on population, employment, and regional resilience in Northern Manitoba. The project combines harmonized longitudinal Census data with GIS-based infrastructure exposure and quasi-experimental methods.
 
-**Methodology:** Applied spatial analysis ([Elhorst, 2014](https://doi.org/10.1007/978-3-642-40340-8)) and baseline DiD ([Ashenfelter & Card, 1985](https://davidcard.berkeley.edu/papers/train-prog-estimates.pdf)), with preliminary spatial DiD estimates of direct and spillover effects ([Delgado & Florax, 2015](https://doi.org/10.1016/j.econlet.2015.10.035)). Refining event-study and robustness analyses, treatment-effect heterogeneity, and distinctions between directly affected and indirectly exposed communities.
+**Methodology:** Applied spatial analysis ([Elhorst, 2014](https://doi.org/10.1007/978-3-642-40340-8)) and baseline DiD, with preliminary spatial estimates of direct and spillover effects ([Delgado & Florax, 2015](https://doi.org/10.1016/j.econlet.2015.10.035)) and ongoing network-interference analysis ([Herskovic & Segal, 2026](https://doi.org/10.3386/w35807)). Refining event-study and robustness analyses, treatment-effect heterogeneity, and distinctions between directly affected and indirectly exposed communities.
 
 [Public synthetic-data methods demonstration](https://github.com/F4b-R0D/hudson-bay-railway-connectivity/blob/main/notebooks/00_synthetic_spatial_did_demo.ipynb) — runnable example of baseline and spatial DiD with simulated data; not empirical Churchill results.
 
 ---
 
-### [The Impact of Road Connection on Employment and Education in Northern Canada — Stringer & Joanis (2022)](https://github.com/F4b-R0D/stringer-joanis-2022-replication)
+### [The Impact of Road Connection on Employment and Education in Northern Canada (Extension)](https://github.com/F4b-R0D/stringer-joanis-2022-replication)
 
 **Replication and extension — Work in progress**
 
@@ -34,7 +34,7 @@ Following [Stringer & Joanis (2022)](https://doi.org/10.7202/1094687ar), the pro
 
 ### [A Dynamic Programming Model for Optimal Asset Replacement under Uncertainty](https://github.com/F4b-R0D/Optimal-Replacement-Model)
 
-Quantitative modelling for physical asset maintenance, replacement decisions, and capital planning under uncertainty, motivated by previous professional work. The public repository currently contains the project overview; implementation files are not yet published.
+Quantitative modelling for physical asset maintenance, replacement decisions, and capital planning under uncertainty, motivated by previous professional work. The private repository contains the project overview; implementation files are not yet published.
 
 **Methods:** `Dynamic Programming` · `Stochastic Modelling` · `Optimization` · `NFXP`
 
