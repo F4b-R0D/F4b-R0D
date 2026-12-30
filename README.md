@@ -18,7 +18,9 @@ Spatial econometrics and causal inference · Transportation and infrastructure e
 
 An ex post evaluation of the 2017–2018 Hudson Bay Railway disruption and its effects on population, employment, and regional resilience in Northern Manitoba. The project combines harmonized longitudinal Census data with GIS-based infrastructure exposure and quasi-experimental methods.
 
-**Methods:** `Difference-in-Differences` · `Event Studies` · `Spatial Exposure` · `Moran's I` · `LISA` · `Synthetic Control`
+**Methodology:** Applied spatial analysis ([Elhorst, 2014](https://doi.org/10.1007/978-3-642-40340-8)) and quasi-experimental DiD and event-study methods ([Ashenfelter & Card, 1985](https://davidcard.berkeley.edu/papers/train-prog-estimates.pdf); [Delgado & Florax, 2015](https://doi.org/10.1016/j.econlet.2015.10.035)), testing robustness to alternative comparison groups.
+
+The research examines treatment-effect heterogeneity by transportation access, remoteness, and network exposure, and develops spatial exposure measures to distinguish directly affected communities from indirectly exposed controls.
 
 ---
 
