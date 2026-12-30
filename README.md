@@ -10,7 +10,7 @@ I research infrastructure and connectivity shocks, economic resilience, and regi
 
 Spatial econometrics and causal inference · Transportation and infrastructure economics · Urban and regional economics · Spatial spillovers and network effects · GIS and geospatial data science · Longitudinal spatial panels · Arctic and northern economics
 
-## Current Research Projects
+## Research Projects
 
 ### [Rail Connectivity Disruptions and Socioeconomic Resilience in Remote Canada: Quasi-Experimental Evidence from the Hudson Bay Railway Corridor, 1996–2021](https://github.com/F4b-R0D/hudson-bay-railway-connectivity)
 
@@ -26,9 +26,9 @@ An ex post evaluation of the 2017–2018 Hudson Bay Railway disruption and its e
 
 ### [The Impact of Road Connection on Employment and Education in Northern Canada (Extension)](https://github.com/F4b-R0D/stringer-joanis-2022-replication)
 
-**Replication and extension — Work in progress**
+**Replication and extension — Completed (2026)**
 
-Following [Stringer & Joanis (2022)](https://doi.org/10.7202/1094687ar), the project reconstructs a municipal Census panel and integrates GIS. The TWFE extension incorporates sequential treatment indicators; staggered-treatment estimation following [Callaway & Sant’Anna (2021)](https://doi.org/10.1016/j.jeconom.2020.12.001) is in development. The public repository currently contains the design and replication scaffold.
+Following [Stringer & Joanis (2022)](https://doi.org/10.7202/1094687ar), the project reconstructed a municipal Census panel and integrated GIS. The TWFE extension incorporated sequential treatment indicators and applied staggered-treatment estimation following [Callaway & Sant’Anna (2021)](https://doi.org/10.1016/j.jeconom.2020.12.001), obtaining results consistent with the original study’s main findings. The public repository currently contains the design and replication scaffold; the completed empirical materials have not yet been published there.
 
 ## Selected Quantitative Projects
 
