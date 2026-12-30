@@ -18,9 +18,9 @@ Spatial econometrics and causal inference · Transportation and infrastructure e
 
 An ex post evaluation of the 2017–2018 Hudson Bay Railway disruption and its effects on population, employment, and regional resilience in Northern Manitoba. The project combines harmonized longitudinal Census data with GIS-based infrastructure exposure and quasi-experimental methods.
 
-**Methodology:** Applied spatial analysis ([Elhorst, 2014](https://doi.org/10.1007/978-3-642-40340-8)) and quasi-experimental DiD and event-study methods ([Ashenfelter & Card, 1985](https://davidcard.berkeley.edu/papers/train-prog-estimates.pdf); [Delgado & Florax, 2015](https://doi.org/10.1016/j.econlet.2015.10.035)), testing robustness to alternative comparison groups.
+**Methodology:** Applied spatial analysis ([Elhorst, 2014](https://doi.org/10.1007/978-3-642-40340-8)) and baseline DiD ([Ashenfelter & Card, 1985](https://davidcard.berkeley.edu/papers/train-prog-estimates.pdf)), with preliminary spatial DiD estimates of direct and spillover effects ([Delgado & Florax, 2015](https://doi.org/10.1016/j.econlet.2015.10.035)). Refining event-study and robustness analyses, treatment-effect heterogeneity, and distinctions between directly affected and indirectly exposed communities.
 
-The research examines treatment-effect heterogeneity by transportation access, remoteness, and network exposure, and develops spatial exposure measures to distinguish directly affected communities from indirectly exposed controls.
+[Public synthetic-data methods demonstration](https://github.com/F4b-R0D/hudson-bay-railway-connectivity/blob/main/notebooks/00_synthetic_spatial_did_demo.ipynb) — runnable example of baseline and spatial DiD with simulated data; not empirical Churchill results.
 
 ---
 
@@ -28,15 +28,13 @@ The research examines treatment-effect heterogeneity by transportation access, r
 
 **Replication and extension — Work in progress**
 
-The project combines longitudinal Census data, geographic harmonization, GIS, and modern treatment-effect estimators to study how road connectivity affects employment and education in remote communities.
-
-**Methods:** `TWFE` · `Staggered DiD` · `Callaway & Sant'Anna` · `GIS` · `Network Exposure`
+Following [Stringer & Joanis (2022)](https://doi.org/10.7202/1094687ar), the project reconstructs a municipal Census panel and integrates GIS. The TWFE extension incorporates sequential treatment indicators; staggered-treatment estimation following [Callaway & Sant’Anna (2021)](https://doi.org/10.1016/j.jeconom.2020.12.001) is in development. The public repository currently contains the design and replication scaffold.
 
 ## Selected Quantitative Projects
 
 ### [A Dynamic Programming Model for Optimal Asset Replacement under Uncertainty](https://github.com/F4b-R0D/Optimal-Replacement-Model)
 
-Quantitative modelling for physical asset maintenance, replacement decisions, and capital planning under uncertainty, motivated by previous professional work.
+Quantitative modelling for physical asset maintenance, replacement decisions, and capital planning under uncertainty, motivated by previous professional work. The public repository currently contains the project overview; implementation files are not yet published.
 
 **Methods:** `Dynamic Programming` · `Stochastic Modelling` · `Optimization` · `NFXP`
 
